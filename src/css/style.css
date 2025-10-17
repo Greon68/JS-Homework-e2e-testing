@@ -1,0 +1,36 @@
+
+
+.img {
+    width: 160px;
+    opacity: 0.3;
+}
+
+.active {
+    opacity: 1;
+}
+
+.input, .btn {
+    font-size: 25px;
+    padding: 10px;
+    border-radius: 7px;
+}
+
+.btn:hover {
+    background-color: cadetblue;
+    color: white;
+    cursor: pointer;
+}
+
+.result {
+    margin-top: 10px;
+    font-size: 25px;
+    color: rgb(124, 51, 24);
+}
+
+.valid {
+    background-color: rgb(64, 215, 142);
+}
+
+.invalid {
+    background-color: rgb(251, 197, 197);
+}
